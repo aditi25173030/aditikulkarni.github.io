@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Aditi Kulkarni portfolio</title>
+<meta name="claude:search" content="Personal portfolio website for Aditi Kulkarni, covering people, operations and consulting projects. Visitors can try a working CV screening demo with fictional candidates, change the criteria weights and read the evidence, compare a set of human and AI interview choices, then browse four project case studies. Pink poster look with an illustrated crowd.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;700&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d0f20);--ink:light-dark(#2a1230,#fbeaf0);--field:light-dark(#ffc2d1,#4a1c40);--soft:light-dark(#fff0f4,#2c1730);--red:light-dark(#c92a1c,#ff8b78);--line:light-dark(#e3c3cf,#5b3757);--mut:light-dark(#644a68,#d3b6cc)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(30px,4vw,42px)}h3{font-size:24px;line-height:1.15}
+p{margin:0;max-width:64ch}a{color:inherit;text-underline-offset:4px}
+.band{padding:clamp(40px,6vw,76px) max(5vw,16px,calc((100vw - 1240px)/2))}
+.field{background:var(--field)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:8px 20px;border-radius:8px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.top{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding-block:14px}
+.top b{margin-right:auto;font:700 20px Gabarito,sans-serif}.top a{min-height:44px;display:inline-flex;align-items:center;font-weight:500}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,60px);align-items:end;padding-top:clamp(20px,4vw,48px);padding-bottom:0}
+.hero>div{display:grid;gap:20px;padding-bottom:clamp(36px,6vw,80px)}
+.acts{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
+figure{margin:0}figure svg{display:block;width:100%;height:auto}
+figcaption{font-size:14px;padding-bottom:10px}
+@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr)}.hero>div{padding-bottom:8px}}
+</style>
+<header class="field">
+<nav class="band top" aria-label="Main"><b>Aditi Kulkarni</b><a href="#demo">Screening demo</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<div class="band hero">
+<div><h1>I make hiring, onboarding and projects run properly</h1>
+<p>I’m a UCL People Analytics graduate in London with a psychology degree. I’m looking for operations, HR and consulting roles where I can combine organised work with careful use of AI.</p>
+<div class="acts"><a class="btn" href="#demo">Try the screening demo</a><a href="#projects">See my projects</a></div></div>
+<figure><figcaption>104 young professionals answered my dissertation survey on generative AI. Here’s one figure for each.</figcaption>
+<svg id="crowd" viewBox="0 0 780 540" role="img" aria-label="Illustrated crowd of 104 people"></svg></figure>
+</div></header>
+
+<main>
+<style>
+#demo{display:grid;gap:26px}.lead{display:grid;gap:12px}
+.tool{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(22px,4vw,52px);align-items:start}
+.tool h3{margin-bottom:12px}
+.w{display:grid;grid-template-columns:1fr auto;padding:8px 0}.w label{font-weight:500}.w output{font-weight:600}
+.w input{grid-column:1/-1;width:100%;height:36px;margin:0;accent-color:var(--red)}
+.pre{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.pre button{min-height:44px;padding:6px 14px;border:1.5px solid var(--ink);border-radius:8px;background:none;color:inherit;font:600 15px Figtree,sans-serif;cursor:pointer}
+.pre button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.row{display:grid;grid-template-columns:112px minmax(0,1fr) 40px;gap:12px;align-items:center;width:100%;min-height:48px;padding:6px 10px;border:0;border-radius:8px;background:none;color:inherit;font:500 16px Figtree,sans-serif;text-align:left;cursor:pointer}
+.row:hover,.row[aria-pressed=true]{background:var(--field)}
+.row i{height:20px;border-radius:4px;background:var(--ink);display:block}.row:first-child i{background:var(--red)}.row b{text-align:right}
+#why{margin-top:18px;padding:20px;border-radius:12px;background:var(--soft)}
+#why dl{margin:12px 0 0;display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:8px 18px;font-size:16px}
+#why dt{font-weight:600}#why dd{margin:0}.gap{color:var(--red);font-weight:600}
+#verdict{font-weight:600;font-size:19px;min-height:3.1em}.note{font-size:15px;color:var(--mut)}
+@media(max-width:640px){.tool{grid-template-columns:minmax(0,1fr)}#why dl{grid-template-columns:minmax(0,1fr);gap:2px}#why dd{margin-bottom:10px}.row{grid-template-columns:98px minmax(0,1fr) 34px;padding-inline:6px}}
+</style>
+<section class="band" id="demo">
+<div class="lead"><h2>Who makes the shortlist?</h2>
+<p>You’re hiring an HR coordinator. Move the sliders to say what matters most, then choose a candidate to see the evidence behind the score. Names are hidden so the evidence comes first.</p>
+<p class="note">All six candidates are fictional. Their ratings were set in advance and this page only does the arithmetic, so no AI is scoring anyone here.</p></div>
+<div class="tool">
+<div><h3>What matters for this job</h3><div id="weights"></div><div class="pre" id="presets"></div></div>
+<div><p id="verdict" aria-live="polite"></p><div id="rank"></div><div id="why"></div></div>
+</div>
+<p><strong>Why it works this way:</strong> a ranking can change when the weights change, so it should start a conversation, not end one. Missing evidence is flagged as a question for the interview, and a person makes the decision.</p>
+</section>
+
+<style>
+#choices{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(22px,4vw,56px);align-items:start}
+#choices>div{display:grid;gap:14px}#choices .end{grid-column:1/-1;background:var(--field);border-radius:12px;padding:24px}#choices table{width:100%;border-collapse:collapse;font-size:16px}
+#choices th,#choices td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1.5px solid var(--line);font-weight:500}
+#choices td{width:86px}#choices th span{display:block;font-weight:400;font-size:15px}
+#choices .yes{font-weight:600;color:var(--red)}#choices .split{background:var(--field)}#choices .split .yes{color:var(--ink)}
+@media(max-width:640px){#choices{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="choices" style="padding-top:0">
+<div><h2>Where Claude and I disagreed</h2>
+<p>I had six fictional candidates for an entry-level HR coordinator job and could interview three. Claude and I both chose A and F. I picked B for the last place and Claude picked E.</p>
+<p><strong>Why I chose F:</strong> a 14-month gap doesn’t tell you what kind of person someone is, and F has a year of HR experience.</p>
+<p><strong>Why I chose A:</strong> there are two spelling mistakes, but 20 interviews a week for six months is a lot.</p>
+<p><strong>Why I chose B:</strong> B has no work experience, but I’d still want to see what they’ve learned and what they would do with it.</p>
+<p><strong>Why Claude chose E:</strong> two years of keeping 400 records accurate is direct evidence for this job, while B’s CV shows study but no practice.</p>
+<p class="note">The choices and reasons for A, B and F are mine, tidied up from my own words. Claude wrote the candidates and saw my choices before making its own, so this is a small discussion exercise, not a controlled test.</p></div>
+<div><table><thead><tr><th scope="col">Candidate</th><th scope="col">Me</th><th scope="col">Claude</th></tr></thead><tbody><tr><th scope="row">A<span>Recruitment assistant for 6 months, 20 interviews a week, two spelling mistakes</span></th><td class="yes">Interview</td><td class="yes">Interview</td></tr><tr class=split><th scope="row">B<span>HR master’s with Distinction, no work experience</span></th><td class="yes">Interview</td><td>No</td></tr><tr><th scope="row">C<span>Restaurant supervisor for 3 years, ran rotas for 25 staff, no HR experience</span></th><td>No</td><td>No</td></tr><tr><th scope="row">D<span>HR intern for 2 months, big claims with no examples</span></th><td>No</td><td>No</td></tr><tr class=split><th scope="row">E<span>School administrator for 2 years, kept 400 pupil records accurate</span></th><td>No</td><td class="yes">Interview</td></tr><tr><th scope="row">F<span>HR assistant for 1 year, unexplained 14-month gap since</span></th><td class="yes">Interview</td><td class="yes">Interview</td></tr></tbody></table></div>
+<div class="end"><h3>What AI should never decide by itself</h3>
+<p>AI should never make the hiring decision. It can misread a CV, and it can suggest reasons not to choose someone, but a person should cross-check them and decide.</p>
+<p>Take salary. If the budget is £35,000 and someone asks for £36,000, an AI told to stick to the budget could reject them automatically, without looking at anything else they offer.</p></div>
+</section>
+
+<style>
+#projects{background:var(--soft)}.case{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:14px clamp(22px,4vw,56px);padding:34px 0;border-top:1.5px solid var(--line)}
+#projects h2{margin-bottom:30px}.case:last-child{padding-bottom:0}
+.big{font:700 clamp(54px,8vw,92px)/.9 Gabarito,sans-serif;color:var(--red);display:block}.big+span{display:block;margin-top:8px;font-weight:500;max-width:22ch}
+.case>div:last-child{display:grid;gap:12px;align-content:start}.case small{font-size:15px;color:var(--mut)}
+@media(max-width:640px){.case{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="projects"><h2>Projects I’ve worked on</h2>
+<article class="case"><div><span class="big">4</span><span>documents delivered in 4 weeks</span></div><div>
+<h3>Leading a consulting team for a start-up</h3><small>0rCA, through UCL and Practera, May to June 2026</small>
+<p><strong>The brief:</strong> a UK start-up needed a report, a guidebook and two research papers in a month.</p>
+<p><strong>What I did:</strong> I led a six-person remote team, built a plan with five milestones and tracked about 40 actions. I also wrote the guidebook’s five-part policy section, so partners in different countries could follow it under their own laws.</p>
+<p><strong>Result:</strong> all four documents were delivered within the four weeks.</p></div></article>
+<article class="case"><div><span class="big">12</span><span>measures for deciding whether an AI pilot is working</span></div><div>
+<h3>Planning an AI pilot with a BASF vice president</h3><small>BASF reverse mentoring, June to August 2026</small>
+<p><strong>The question:</strong> how could a commercial team adopt AI, and how would it know the tools were helping?</p>
+<p><strong>What I did:</strong> over eight one-to-one sessions I explored possible uses, then designed a six-month pilot with a four-stage roadmap, four AI champions and a KPI scorecard.</p>
+<p><strong>Result:</strong> I presented the proposal and a final report, and received positive feedback from the vice president. This was a proposal, not a pilot that has been run.</p></div></article>
+<article class="case"><div><span class="big">104</span><span>survey responses analysed</span></div><div>
+<h3>What generative AI does for early careers</h3><small>UCL MSc dissertation, completed September 2026</small>
+<p><strong>The question:</strong> how does using generative AI relate to young professionals’ skills, confidence and career growth?</p>
+<p><strong>What I did:</strong> I reviewed more than 40 papers, built a questionnaire from four existing scales and ran regression analysis in SPSS. I used ChatGPT and Claude in the literature review and checked their output against the original papers.</p>
+<p><strong>Finding:</strong> generative AI use was linked to stronger skill development and career growth. A survey shows a link, not that one causes the other.</p></div></article>
+<article class="case"><div><span class="big">10</span><span>new starters ready on day one</span></div><div>
+<h3>Getting new starters ready</h3><small>HR internship, Indian Immunologicals, May to June 2024</small>
+<p><strong>The problem:</strong> joining paperwork, first-day details and induction all had to be in place before people arrived.</p>
+<p><strong>What I did:</strong> I wrote a 15-step Excel checklist and process notes, and sent each new starter a welcome email. I also designed induction sessions for 15 new joiners.</p>
+<p><strong>Result:</strong> all ten starters were ready on their first day, and the induction was rated 4 out of 5.</p></div></article>
+</section>
+
+<style>
+#about{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(22px,4vw,52px)}#about h3{margin-bottom:10px}
+@media(max-width:640px){#about{grid-template-columns:minmax(0,1fr)}}
+#contact{display:grid;gap:18px;justify-items:start}#contact p{overflow-wrap:anywhere}
+</style>
+<section class="band" id="about">
+<div><h3>Education</h3><p>MSc People Analytics and Human-Centric Management, University College London, Merit</p><p style="margin-top:10px">BSc (Hons) Psychology, Christ University, 2:1 equivalent</p></div>
+<div><h3>Tools</h3><p>Excel, SPSS, Google Forms, Qualtrics, Teams and Microsoft 365 Copilot. Python and R through my UCL coursework.</p></div>
+<div><h3>How I use AI</h3><p>For research, first drafts and summaries. I check the output against the source and keep people’s personal details out of it.</p></div>
+</section>
+</main>
+<section class="band field" id="contact"><h2>Let’s talk</h2>
+<p>I’m in London and open to internships and entry-level roles in operations, HR and consulting.</p>
+<a class="btn" href="https://www.linkedin.com/in/aditi-kulkarni-290668269">Message me on LinkedIn</a>
+<p>Or email <a href="mailto:kulkarniaditi1701@gmail.com">kulkarniaditi1701@gmail.com</a></p></section>
+
+<script>{
+const $=i=>document.getElementById(i);
+// crowd: 8 rows of 13
+const skin=['#8a4f35','#c98a62','#efc09c','#5f3426'],top=['#2a1230','#ffffff','#d6402f','#8e3b6d','#f58fa8'],hair=['#23101f','#4a2418','#7a3b22'];
+let g='';
+for(let r=0;r<8;r++)for(let c=0;c<13;c++){const k=r*13+c,s=.72+r*.055,x=30+c*60+(r%2?14:-10),y=50+r*58,t=top[(k*7+r*3)%5],h=hair[(k*5+r)%3];
+g+=`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-34 110V58Q-34 26 0 26T34 58V110Z" fill="${t}"/><path d="M8 27Q34 30 34 58V110H14Z" fill="#2a1230" opacity=".16"/><rect x="-7" y="12" width="14" height="22" rx="7" fill="${skin[(k*3+r)%4]}"/>${k%3==1?`<path d="M-21 26Q-25-24 0-24T21 26Z" fill="${h}"/>`:''}<circle r="17" fill="${skin[(k*3+r)%4]}"/><path d="M-18 1Q-19-21 0-21T18 1Q8-9-2-9T-18 1Z" fill="${h}"/></g>`}
+$('crowd').innerHTML=g;
+
+const crit=['Recruitment coordination','Accurate records','Written communication','Excel','Supporting managers'];
+const presets={Balanced:[5,4,3,3,4],'People first':[4,2,5,1,5],'Data first':[1,5,2,5,1]};
+const people=[
+['A',[4,3,3,2,3],['Booked 20 interviews a week for a retailer','Kept a candidate log with few errors','Wrote candidate updates and invitations','Filters and simple tables','Supported two store managers']],
+['B',[2,4,2,4,2],['Helped at one assessment day','Checked payroll records every week','Short internal emails only','Pivot tables and lookups in a finance role','Reported to one team leader']],
+['C',[3,2,4,1,4],['Scheduled volunteers for a festival','Kept paper sign-in sheets','Wrote a volunteer handbook','Lists it as a skill, with no example','Main contact for six event leads']],
+['D',[1,3,3,3,null],['Sat in on two interviews','Maintained a library database','Wrote guides for new library users','Built a stock tracker','']],
+['E',[2,1,3,2,3],['Arranged tutor trial lessons','Mentions records, with no detail','Wrote weekly notes to parents','Simple timetables','Helped three tutors plan their weeks']],
+['F',[0,4,3,4,1],['CV says they have not worked in recruitment','Audited 500 stock records','Wrote monthly summary reports','Built an automated stock report','Worked mostly alone']]];
+let S={w:[...presets.Balanced],sel:'A'};
+const word=['Ignore','Slight','Useful','Important','Very important','Essential'];
+$('weights').innerHTML=crit.map((c,i)=>`<div class="w"><label for="w${i}">${c}</label><output id="o${i}" for="w${i}"></output><input id="w${i}" type="range" min="0" max="5"></div>`).join('');
+$('presets').innerHTML=Object.keys(presets).map(p=>`<button type="button" data-p="${p}">${p}</button>`).join('');
+function draw(){
+ const tot=S.w.reduce((a,b)=>a+b,0);
+ S.w.forEach((v,i)=>{$('w'+i).value=v;$('o'+i).textContent=word[v];$('w'+i).setAttribute('aria-valuetext',word[v])});
+ document.querySelectorAll('[data-p]').forEach(b=>b.setAttribute('aria-pressed',presets[b.dataset.p].join()===S.w.join()));
+ const list=people.map(([n,r,e])=>({n,r,e,s:tot?Math.round(r.reduce((a,v,i)=>a+(v||0)*S.w[i],0)/(4*tot)*100):0})).sort((a,b)=>b.s-a.s||a.n.localeCompare(b.n));
+ const [a,b]=list,d=a.s-b.s;
+ $('verdict').textContent=!tot?'Give at least one criterion some weight to rank the candidates.':d<=5?`Candidates ${a.n} and ${b.n} are ${d?`only ${d} point${d>1?'s':''} apart`:'level'}. That’s too close to separate on scores alone.`:`Candidate ${a.n} leads by ${d} points with these priorities.`;
+ $('rank').innerHTML=list.map(p=>`<button type="button" class="row" data-c="${p.n}" aria-pressed="${p.n===S.sel}"><span>Candidate ${p.n}</span><span><i style="width:${p.s}%"></i></span><b>${p.s}</b></button>`).join('');
+ const p=list.find(x=>x.n===S.sel);
+ $('why').innerHTML=`<h3>Candidate ${p.n}: the evidence</h3><dl>${crit.map((c,i)=>`<dt>${c}</dt><dd>${p.r[i]===null?'<span class="gap">Not mentioned on the CV. Ask at interview.</span>':`${p.e[i]} (${p.r[i]} out of 4)`}</dd>`).join('')}</dl>`;
+}
+$('weights').addEventListener('input',e=>{S.w[+e.target.id.slice(1)]=+e.target.value;draw()});
+$('presets').addEventListener('click',e=>{const p=e.target.dataset.p;if(p){S.w=[...presets[p]];draw()}});
+$('rank').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b){S.sel=b.dataset.c;draw();document.querySelector(`[data-c="${S.sel}"]`).focus()}});
+const hot=window.claude?.hot;hot?.snapshot?.(()=>S);
+const start=d=>{if(d?.w?.length===5)S=d;draw()};
+draw();hot?.ready?hot.ready(start):start(hot?.data);
+}</script>
+</body></html>
